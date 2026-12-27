@@ -59,7 +59,19 @@ This toolkit provides a structured approach to identifying, documenting, priorit
 
 ## Toolkit Resources
 
-Audit checklists, diagnostic guides and reporting templates will be published progressively within this repository.
+## Toolkit Resources
+
+| Resource | Purpose |
+| :--- | :--- |
+| [Technical SEO Audit Checklist](technical-seo-audit-checklist.md) | Comprehensive website audit |
+| [Crawlability & Indexation Guide](crawlability-indexation-guide.md) | Search accessibility and indexing diagnostics |
+| [Core Web Vitals Guide](core-web-vitals-guide.md) | Website performance optimisation |
+| [Google Search Console Audit](google-search-console-audit.md) | Search performance monitoring |
+| [Robots.txt & Sitemap Guide](robots-txt-sitemap-guide.md) | Crawl management and URL discovery |
+| [Canonical & Redirect Audit](canonical-redirect-audit.md) | Duplicate URLs and redirect management |
+| [Structured Data Guide](structured-data-guide.md) | Schema implementation and validation |
+| [SEO Audit Report Template](seo-audit-report-template.md) | Professional client reporting |
+| [SEO Case Study Template](case-study-template.md) | Evidence-based project documentation |
 
 ## Official References
 
